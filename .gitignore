@@ -1,0 +1,8 @@
+# 作業用（ゲームから取り出した原文・IL ダンプ・翻訳の原文チャンクを含むので公開しない）
+work/
+# 配布物の中身のバイナリ（BepInEx・フォント・ビルドしたプラグイン）と配布 zip
+配布用/files/
+*.zip
+fonts/*.ttf
+tools/check_report.txt
+__pycache__/
