@@ -65,7 +65,7 @@ py -3 tools/make_release.py      # 配布 zip を作る（--install でゲーム
 ## ライセンス
 
 - プログラムと訳文: MIT License（[LICENSE](LICENSE)）
-- まきばフォント v1.3: (C)hui 2005（ふい字置き場。現在は Vector のダウンロードページ se376386）。ゲームなどへの同梱は事前連絡なしで可、フォントファイルの販売・加工は不可（[fonts/Readme_M.txt](fonts/Readme_M.txt)、Shift_JIS）
+- まきばフォント v1.3: (C)hui 2005（ふい字置き場。配布元: https://www.vector.co.jp/download/file/data/writing/fh458558.html ）。ゲームなどへの同梱は事前連絡なしで可、フォントファイルの販売・加工は不可（[fonts/Readme_M.txt](fonts/Readme_M.txt)、Shift_JIS）
 - Zen Maru Gothic: SIL Open Font License 1.1（https://github.com/googlefonts/zen-marugothic 、[fonts/ZenMaruGothic_OFL.txt](fonts/ZenMaruGothic_OFL.txt)）
 - LINE Seed JP: © LY Corporation、SIL Open Font License 1.1（https://github.com/line/seed 、[fonts/LINESeedJP_OFL.txt](fonts/LINESeedJP_OFL.txt)）
 - BepInEx: MIT License。同梱の UnityDoorstop（winhttp.dll）は GNU LGPL 2.1

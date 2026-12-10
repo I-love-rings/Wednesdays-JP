@@ -70,6 +70,7 @@ BepInEx\config\jp.ilovering.wednesdaysjp.cfg（初回起動で作られます）
 ・パッチのプログラム: MIT License
 ・訳文: 有志による非公式の翻訳です
 ・まきばフォント: (C)hui 2005（作者: ふい氏「ふい字置き場」）
+    配布元: https://www.vector.co.jp/download/file/data/writing/fh458558.html
     フリーウェア。作者の利用規約により、ゲームなどへの同梱は事前連絡なしで可。フォントファイルの販売・加工は不可。
     同梱の説明書: BepInEx\plugins\WednesdaysJP\MakibaFont_Readme.txt
 ・Zen Maru Gothic: Copyright 2021 The Zen Maru Gothic Project Authors
